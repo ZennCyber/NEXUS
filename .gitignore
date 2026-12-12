@@ -1,0 +1,17 @@
+# Signing keys — NEVER upload these
+*.keystore
+*.jks
+debug.keystore
+
+# Build output
+*.apk
+*.aab
+*.dex
+build/
+out/
+__pycache__/
+
+# Local config / secrets
+.env
+*.env
+local.properties
